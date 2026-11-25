@@ -25,5 +25,6 @@
     "test": "vitest run",
     "typecheck": "tsc --noEmit"
   },
-  "private": true
+  "private": true,
+  "packageManager": "pnpm@11.28.12"
 }
